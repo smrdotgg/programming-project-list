@@ -120,6 +120,14 @@ export default function ProjectList(props: Props) {
 						{props.projects.length} project
 						{props.projects.length !== 1 ? "s" : ""} found
 					</p>
+					<a
+						href="/source.jpg"
+						class="text-xs text-slate-400 hover:text-blue-600 mt-1.5 inline-block transition-colors"
+						target="_blank"
+						rel="noopener noreferrer"
+					>
+						View original source →
+					</a>
 				</div>
 
 				<div class="flex items-center gap-2">
