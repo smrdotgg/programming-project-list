@@ -8,6 +8,7 @@ import {
   Search,
   ArrowDownWideNarrow,
   ArrowUpWideNarrow,
+  SlidersHorizontal,
 } from "lucide-solid";
 import type { Category, Difficulty, FilterState, Project, SortField, SortOrder } from "../types";
 import ProjectCard from "./ProjectCard";
@@ -30,6 +31,7 @@ interface Props {
   projects: Project[];
   state: FilterState;
   onUpdate: (state: Partial<FilterState>) => void;
+  onOpenFilters: () => void;
 }
 
 export default function ProjectList(props: Props) {
@@ -111,6 +113,22 @@ export default function ProjectList(props: Props) {
             </button>
           </div>
         </div>
+      </div>
+
+      {/* Mobile filter button */}
+      <div class="lg:hidden mb-4">
+        <button
+          onClick={props.onOpenFilters}
+          class="w-full flex items-center justify-center gap-2 py-2.5 px-4 rounded-lg border border-slate-200 bg-white text-sm font-medium text-slate-700 hover:bg-slate-50 transition-colors"
+        >
+          <SlidersHorizontal class="w-4 h-4" />
+          Filters
+          <Show when={activeFilters().length > 0}>
+            <span class="ml-1 inline-flex items-center justify-center w-5 h-5 rounded-full bg-slate-900 text-white text-xs font-bold">
+              {activeFilters().length}
+            </span>
+          </Show>
+        </button>
       </div>
 
       {/* Active Filters */}
