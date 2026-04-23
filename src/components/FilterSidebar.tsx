@@ -10,7 +10,7 @@ interface Props {
 
 export default function FilterSidebar(props: Props) {
   return (
-    <aside class="w-full lg:w-72 flex-shrink-0 lg:sticky lg:top-8 lg:max-h-[calc(100vh-4rem)] lg:overflow-y-auto pr-2">
+    <aside class="w-full lg:w-72 flex-shrink-0 pr-2">
       <FilterPanel {...props} />
     </aside>
   );

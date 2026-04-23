@@ -62,9 +62,9 @@ const App: Component = () => {
           </div>
         </div>
 
-        <div class="flex flex-col lg:flex-row lg:items-start gap-8">
+        <div class="flex flex-col lg:flex-row lg:items-start gap-8 lg:h-[calc(100vh-4rem)]">
           {/* Desktop sidebar */}
-          <div class="hidden lg:block">
+          <div class="hidden lg:block lg:max-h-full lg:overflow-y-auto">
             <FilterSidebar
               state={state()}
               onUpdate={updateState}
@@ -73,12 +73,14 @@ const App: Component = () => {
             />
           </div>
 
-          <ProjectList
-            projects={filteredProjects()}
-            state={state()}
-            onUpdate={updateState}
-            onOpenFilters={() => setIsFilterOpen(true)}
-          />
+          <div class="flex-1 lg:max-h-full lg:overflow-y-auto">
+            <ProjectList
+              projects={filteredProjects()}
+              state={state()}
+              onUpdate={updateState}
+              onOpenFilters={() => setIsFilterOpen(true)}
+            />
+          </div>
 
           {/* Mobile filter sheet */}
           <FilterSheet
