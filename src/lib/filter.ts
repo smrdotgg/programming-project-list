@@ -20,6 +20,17 @@ const projects: Project[] = Object.entries(rawData as Record<string, RawProject>
   comments: data.comments,
 }));
 
+const DIFFICULTIES: Difficulty[] = ["easy", "medium", "difficult", "f_you"];
+const CATEGORIES: Category[] = [
+  "algorithmic",
+  "artificial intelligence",
+  "compiler/interpreter/debugger",
+  "emulation/modeling",
+  "games",
+  "practical",
+  "unknown",
+];
+
 // Initialize Fuse for fuzzy search
 const fuse = new Fuse(projects, {
   keys: ["title", "comments"],
@@ -29,7 +40,7 @@ const fuse = new Fuse(projects, {
   minMatchCharLength: 1,
 });
 
-export { projects };
+export { projects, DIFFICULTIES, CATEGORIES };
 
 const DIFFICULTY_ORDER: Record<Difficulty, number> = {
   easy: 0,
@@ -65,12 +76,10 @@ export function filterAndSort(state: FilterState): Project[] {
   result.sort((a, b) => {
     switch (state.sortBy) {
       case "relevance": {
-        // When searching, maintain fuse relevance order (already sorted by fuse)
-        // If not searching, fallback to index
         if (!state.query.trim()) {
           return (a.index - b.index) * order;
         }
-        return 0; // keep fuse order
+        return 0;
       }
       case "index":
         return (a.index - b.index) * order;
@@ -86,16 +95,77 @@ export function filterAndSort(state: FilterState): Project[] {
   return result;
 }
 
-export function getCounts(query: string) {
-  const allProjects = query.trim() ? fuse.search(query.trim()).map((r) => r.item) : [...projects];
+export interface ReactiveCounts {
+  counts: Map<Difficulty | Category, number>;
+  unionCounts: Map<Difficulty | Category, number>;
+}
 
-  const difficultyCounts = new Map<Difficulty, number>();
-  const categoryCounts = new Map<Category, number>();
+export function getReactiveCounts(state: FilterState, targetGroup: "difficulty" | "category"): ReactiveCounts {
+  const searchResults = state.query.trim()
+    ? fuse.search(state.query.trim()).map((r) => r.item)
+    : [...projects];
 
-  for (const p of allProjects) {
-    difficultyCounts.set(p.difficulty, (difficultyCounts.get(p.difficulty) || 0) + 1);
-    categoryCounts.set(p.category, (categoryCounts.get(p.category) || 0) + 1);
+  if (targetGroup === "difficulty") {
+    // Apply category filters (cross-group)
+    const base = state.selectedCategories.size > 0
+      ? searchResults.filter((p) => state.selectedCategories.has(p.category))
+      : searchResults;
+
+    const counts = new Map<Difficulty, number>();
+    for (const p of base) {
+      counts.set(p.difficulty, (counts.get(p.difficulty) || 0) + 1);
+    }
+
+    const unionCounts = new Map<Difficulty, number>();
+    for (const difficulty of DIFFICULTIES) {
+      const toggledSet = new Set(state.selectedDifficulties);
+      if (toggledSet.has(difficulty)) {
+        toggledSet.delete(difficulty);
+      } else {
+        toggledSet.add(difficulty);
+      }
+
+      let unionBase = [...searchResults];
+      if (state.selectedCategories.size > 0) {
+        unionBase = unionBase.filter((p) => state.selectedCategories.has(p.category));
+      }
+      if (toggledSet.size > 0) {
+        unionBase = unionBase.filter((p) => toggledSet.has(p.difficulty));
+      }
+      unionCounts.set(difficulty, unionBase.length);
+    }
+
+    return { counts, unionCounts };
+  } else {
+    // Apply difficulty filters (cross-group)
+    const base = state.selectedDifficulties.size > 0
+      ? searchResults.filter((p) => state.selectedDifficulties.has(p.difficulty))
+      : searchResults;
+
+    const counts = new Map<Category, number>();
+    for (const p of base) {
+      counts.set(p.category, (counts.get(p.category) || 0) + 1);
+    }
+
+    const unionCounts = new Map<Category, number>();
+    for (const category of CATEGORIES) {
+      const toggledSet = new Set(state.selectedCategories);
+      if (toggledSet.has(category)) {
+        toggledSet.delete(category);
+      } else {
+        toggledSet.add(category);
+      }
+
+      let unionBase = [...searchResults];
+      if (state.selectedDifficulties.size > 0) {
+        unionBase = unionBase.filter((p) => state.selectedDifficulties.has(p.difficulty));
+      }
+      if (toggledSet.size > 0) {
+        unionBase = unionBase.filter((p) => toggledSet.has(p.category));
+      }
+      unionCounts.set(category, unionBase.length);
+    }
+
+    return { counts, unionCounts };
   }
-
-  return { difficultyCounts, categoryCounts };
 }

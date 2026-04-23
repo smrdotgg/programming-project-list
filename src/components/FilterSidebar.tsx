@@ -5,31 +5,13 @@ import {
   X,
 } from "lucide-solid";
 import type { Category, Difficulty, FilterState } from "../types";
-import { getCounts } from "../lib/filter";
-
-const DIFFICULTIES: Difficulty[] = ["easy", "medium", "difficult", "f_you"];
-const CATEGORIES: Category[] = [
-  "algorithmic",
-  "artificial intelligence",
-  "compiler/interpreter/debugger",
-  "emulation/modeling",
-  "games",
-  "practical",
-  "unknown",
-];
+import { getReactiveCounts, DIFFICULTIES, CATEGORIES } from "../lib/filter";
 
 const DIFFICULTY_LABELS: Record<Difficulty, string> = {
   easy: "Easy",
   medium: "Medium",
   difficult: "Difficult",
   f_you: "F You",
-};
-
-const DIFFICULTY_COLORS: Record<Difficulty, string> = {
-  easy: "bg-emerald-100 text-emerald-800 border-emerald-200",
-  medium: "bg-amber-100 text-amber-800 border-amber-200",
-  difficult: "bg-rose-100 text-rose-800 border-rose-200",
-  f_you: "bg-purple-100 text-purple-800 border-purple-200",
 };
 
 interface Props {
@@ -40,8 +22,12 @@ interface Props {
 }
 
 export default function FilterSidebar(props: Props) {
-  const counts = createMemo(() =>
-    getCounts(props.state.query),
+  const difficultyCounts = createMemo(() =>
+    getReactiveCounts(props.state, "difficulty"),
+  );
+
+  const categoryCounts = createMemo(() =>
+    getReactiveCounts(props.state, "category"),
   );
 
   const activeFilterCount = createMemo(() => {
@@ -71,7 +57,7 @@ export default function FilterSidebar(props: Props) {
   };
 
   return (
-    <aside class="w-full lg:w-72 flex-shrink-0 space-y-6">
+    <aside class="w-full lg:w-72 flex-shrink-0 lg:sticky lg:top-8 lg:max-h-[calc(100vh-4rem)] lg:overflow-y-auto space-y-6 pr-2">
       {/* Search */}
       <div class="space-y-2">
         <label class="text-sm font-semibold text-slate-700">Search</label>
@@ -121,7 +107,9 @@ export default function FilterSidebar(props: Props) {
           <For each={DIFFICULTIES}>
             {(difficulty) => {
               const isChecked = () => props.state.selectedDifficulties.has(difficulty);
-              const count = () => counts().difficultyCounts.get(difficulty) || 0;
+              const count = () => difficultyCounts().counts.get(difficulty) || 0;
+              const unionCount = () => difficultyCounts().unionCounts.get(difficulty) || 0;
+              const showUnion = () => !isChecked() && props.state.selectedDifficulties.size > 0;
               return (
                 <button
                   onClick={() => toggleDifficulty(difficulty)}
@@ -143,12 +131,14 @@ export default function FilterSidebar(props: Props) {
                     </Show>
                   </div>
                   <span class="flex-1 text-left">{DIFFICULTY_LABELS[difficulty]}</span>
-                  <span
-                    class={`text-xs px-1.5 py-0.5 rounded-full ${
-                      isChecked() ? "bg-white text-slate-500" : "text-slate-400"
-                    }`}
-                  >
-                    {count()}
+                  <span class="text-xs">
+                    <span class={isChecked() ? "text-slate-500" : "text-slate-400"}>
+                      {count()}
+                    </span>
+                    <Show when={showUnion()}>
+                      <span class="text-slate-300 mx-0.5">→</span>
+                      <span class={isChecked() ? "text-slate-500" : "text-slate-400"}>{unionCount()}</span>
+                    </Show>
                   </span>
                 </button>
               );
@@ -166,7 +156,9 @@ export default function FilterSidebar(props: Props) {
           <For each={CATEGORIES}>
             {(category) => {
               const isChecked = () => props.state.selectedCategories.has(category);
-              const count = () => counts().categoryCounts.get(category) || 0;
+              const count = () => categoryCounts().counts.get(category) || 0;
+              const unionCount = () => categoryCounts().unionCounts.get(category) || 0;
+              const showUnion = () => !isChecked() && props.state.selectedCategories.size > 0;
               return (
                 <button
                   onClick={() => toggleCategory(category)}
@@ -188,12 +180,14 @@ export default function FilterSidebar(props: Props) {
                     </Show>
                   </div>
                   <span class="flex-1 text-left capitalize">{category}</span>
-                  <span
-                    class={`text-xs px-1.5 py-0.5 rounded-full ${
-                      isChecked() ? "bg-white text-slate-500" : "text-slate-400"
-                    }`}
-                  >
-                    {count()}
+                  <span class="text-xs">
+                    <span class={isChecked() ? "text-slate-500" : "text-slate-400"}>
+                      {count()}
+                    </span>
+                    <Show when={showUnion()}>
+                      <span class="text-slate-300 mx-0.5">→</span>
+                      <span class={isChecked() ? "text-slate-500" : "text-slate-400"}>{unionCount()}</span>
+                    </Show>
                   </span>
                 </button>
               );
