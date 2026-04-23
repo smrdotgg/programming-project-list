@@ -1,0 +1,897 @@
+{
+  "1": {
+    "title": "Download Manager",
+    "difficulty": "medium",
+    "index": 1,
+    "category": "practical"
+  },
+  "2": {
+    "title": "Make an elastic producer/consumer task queue.",
+    "difficulty": "medium",
+    "index": 2,
+    "category": "practical"
+  },
+  "3": {
+    "difficulty": "difficult",
+    "index": 3,
+    "category": "practical",
+    "title": "IRC Client"
+  },
+  "4": {
+    "difficulty": "easy",
+    "index": 4,
+    "category": "practical",
+    "title": "Markov Chain Sentence Generator",
+    "comments": "(Include shitposting capabilities)"
+  },
+  "5": {
+    "difficulty": "medium",
+    "index": 5,
+    "category": "practical",
+    "title": "English Sentence Parser that Points to the Context of a Sentence"
+  },
+  "6": {
+    "difficulty": "medium",
+    "index": 6,
+    "category": "practical",
+    "title": "MIDI Player + Editor"
+  },
+  "7": {
+    "difficulty": "medium",
+    "index": 7,
+    "category": "practical",
+    "title": "Stock Market Simulator Using Yahoo Spreadsheet Data"
+  },
+  "8": {
+    "difficulty": "difficult",
+    "index": 8,
+    "category": "practical",
+    "title": "Parametric/Graphic Equalizer for .wav files",
+    "comments": "(Make it real time)"
+  },
+  "9": {
+    "difficulty": "medium",
+    "index": 9,
+    "category": "practical",
+    "title": "Graphing Calculator",
+    "comments": "(BONUS: Graph the function's derivatives)"
+  },
+  "10": {
+    "difficulty": "easy",
+    "index": 10,
+    "category": "practical",
+    "title": "To-Do List Application",
+    "comments": "(Web app or CLI)"
+  },
+  "11": {
+    "difficulty": "difficult",
+    "index": 11,
+    "category": "practical",
+    "title": "Verlet Integration",
+    "comments": "(Verlet Cloth)"
+  },
+  "12": {
+    "difficulty": "medium",
+    "index": 12,
+    "category": "practical",
+    "title": "TCP/UDP Chat Server + Client"
+  },
+  "13": {
+    "difficulty": "difficult",
+    "index": 13,
+    "category": "practical",
+    "title": "Music Streaming"
+  },
+  "14": {
+    "difficulty": "medium",
+    "index": 14,
+    "category": "practical",
+    "title": "Shazam"
+  },
+  "15": {
+    "difficulty": "easy",
+    "index": 15,
+    "category": "practical",
+    "title": "Chatbot",
+    "comments": "(with conversation retention)"
+  },
+  "16": {
+    "difficulty": "medium",
+    "index": 16,
+    "category": "practical",
+    "title": "Curses Text Editor",
+    "comments": "(with Emacs / Vim Keybindings)"
+  },
+  "17": {
+    "difficulty": "medium",
+    "index": 17,
+    "category": "practical",
+    "title": "Paint Clone"
+  },
+  "18": {
+    "difficulty": "easy",
+    "index": 18,
+    "category": "practical",
+    "title": "Image to ASCII Art"
+  },
+  "19": {
+    "difficulty": "medium",
+    "index": 19,
+    "category": "practical",
+    "title": "Booru (Image Board) Image Downloader"
+  },
+  "20": {
+    "difficulty": "medium",
+    "index": 20,
+    "category": "practical",
+    "title": "Image Converter"
+  },
+  "21": {
+    "difficulty": "medium",
+    "index": 21,
+    "category": "practical",
+    "title": "ID3 Reader"
+  },
+  "22": {
+    "difficulty": "difficult",
+    "index": 22,
+    "category": "practical",
+    "title": "Sound Synthesis (Sine, square, sawtooth, etc...)",
+    "comments": "(\"F You\" mode: Realtime MIDI playback with custom instruments)"
+  },
+  "23": {
+    "difficulty": "medium",
+    "index": 23,
+    "category": "practical",
+    "title": "C++ IDE Plugin for Sublime/Atom",
+    "comments": "(Autocomplete go-to symbol declaration and definition using Clang's AST.)"
+  },
+  "24": {
+    "difficulty": "medium",
+    "index": 24,
+    "category": "practical",
+    "title": "Simple Version Control supporting checkout, commit (with commit message), unlocking, and per-file configuration of number of revisions kept"
+  },
+  "25": {
+    "difficulty": "easy",
+    "index": 25,
+    "category": "practical",
+    "title": "Imageboard (Imagine vichan)"
+  },
+  "26": {
+    "difficulty": "medium",
+    "index": 26,
+    "category": "practical",
+    "title": "Password Manager"
+  },
+  "27": {
+    "difficulty": "difficult",
+    "index": 27,
+    "category": "practical",
+    "title": "Create a Torrent Client (CLI or GUI)"
+  },
+  "28": {
+    "difficulty": "difficult",
+    "index": 28,
+    "category": "practical",
+    "title": "Booru Client"
+  },
+  "29": {
+    "difficulty": "medium",
+    "index": 29,
+    "category": "practical",
+    "title": "Key Press Bot"
+  },
+  "30": {
+    "difficulty": "medium",
+    "index": 30,
+    "category": "practical",
+    "title": "IP/URL Obsucrification",
+    "comments": "(http://www.pc-help.org/obscure.htm)"
+  },
+  "31": {
+    "difficulty": "medium",
+    "index": 31,
+    "category": "practical",
+    "title": "Radix Base Converter (Given a radix base, convert it to decimal)"
+  },
+  "32": {
+    "difficulty": "difficult",
+    "index": 32,
+    "category": "practical",
+    "title": "Chan aggregator (Let's user view various boards from different 'chans')",
+    "comments": "(Bonus: Add 4ChanX and Archiving Functionality)"
+  },
+  "33": {
+    "difficulty": "medium",
+    "index": 33,
+    "category": "practical",
+    "title": "Encrypt a File, and Upload it online"
+  },
+  "34": {
+    "difficulty": "difficult",
+    "index": 34,
+    "category": "practical",
+    "title": "Make a Text Editor that autosaves and includes the date in the filename"
+  },
+  "35": {
+    "difficulty": "easy",
+    "index": 35,
+    "category": "practical",
+    "title": "Create an HSV CoIor Representation"
+  },
+  "36": {
+    "difficulty": "medium",
+    "index": 36,
+    "category": "practical",
+    "title": "Window Manager"
+  },
+  "37": {
+    "difficulty": "f_you",
+    "index": 37,
+    "category": "practical",
+    "title": "Basic Relational Database Software",
+    "comments": "(SQL Support, Handle Relationships, Focus on Efficiency)"
+  },
+  "38": {
+    "difficulty": "medium",
+    "index": 38,
+    "category": "practical",
+    "title": "Pixel Editor"
+  },
+  "39": {
+    "difficulty": "medium",
+    "index": 39,
+    "category": "practical",
+    "title": "Trivial File Transfer Protocol (TFTP): Allow a client to put a file onto a remote host"
+  },
+  "40": {
+    "difficulty": "medium",
+    "index": 40,
+    "category": "practical",
+    "title": "Markdown (HTML/XML) Editor"
+  },
+  "41": {
+    "difficulty": "medium",
+    "index": 41,
+    "category": "practical",
+    "title": "IP Tracking Visualization"
+  },
+  "42": {
+    "difficulty": "easy",
+    "index": 42,
+    "category": "practical",
+    "title": "Port Scanner"
+  },
+  "43": {
+    "difficulty": "easy",
+    "index": 43,
+    "category": "practical",
+    "title": "Old School Demo Effect (Plasma, Tunnel, Scrollers, Zoomers, etc...)"
+  },
+  "44": {
+    "difficulty": "easy",
+    "index": 44,
+    "category": "algorithmic",
+    "title": "Fizzbuzz",
+    "comments": "(BONUS: In Assembly)"
+  },
+  "45": {
+    "difficulty": "easy",
+    "index": 45,
+    "category": "algorithmic",
+    "title": "RPN Calculator"
+  },
+  "46": {
+    "difficulty": "easy",
+    "index": 46,
+    "category": "algorithmic",
+    "title": "Counts occurrences of characters in a Given String",
+    "comments": "(include support for unicode characters)"
+  },
+  "47": {
+    "difficulty": "easy",
+    "index": 47,
+    "category": "algorithmic",
+    "title": "Towers of Hanoi"
+  },
+  "48": {
+    "difficulty": "medium",
+    "index": 48,
+    "category": "algorithmic",
+    "title": "Music Visualizer"
+  },
+  "49": {
+    "difficulty": "medium",
+    "index": 49,
+    "category": "algorithmic",
+    "title": "Unicode Converter",
+    "comments": "(Support for UTF-8, 16LE, 32LE, and 32BE)"
+  },
+  "50": {
+    "difficulty": "easy",
+    "index": 50,
+    "category": "algorithmic",
+    "title": "Calculate the first (n) digits of pi"
+  },
+  "51": {
+    "difficulty": "medium",
+    "index": 51,
+    "category": "algorithmic",
+    "title": "Least Squares Fitting Algorithm"
+  },
+  "52": {
+    "difficulty": "easy",
+    "index": 52,
+    "category": "algorithmic",
+    "title": "Given an Array of Stocks‘s values over time, find the period of time where the stocks could have made the most money"
+  },
+  "53": {
+    "difficulty": "easy",
+    "index": 53,
+    "category": "algorithmic",
+    "title": "Highest Prime Factor Calculator"
+  },
+  "54": {
+    "difficulty": "medium",
+    "index": 54,
+    "category": "algorithmic",
+    "title": "Hide and Extract Data in images (Basic Steganography)",
+    "comments": "(Bonus: include .gif support)"
+  },
+  "55": {
+    "difficulty": "medium",
+    "index": 55,
+    "category": "algorithmic",
+    "title": "Web Page Crawler"
+  },
+  "56": {
+    "difficulty": "easy",
+    "index": 56,
+    "category": "algorithmic",
+    "title": "Password Generator",
+    "comments": "(Let User Choose Options)"
+  },
+  "57": {
+    "difficulty": "medium",
+    "index": 57,
+    "category": "algorithmic",
+    "title": "Vignére cipher encryption/decryption"
+  },
+  "58": {
+    "difficulty": "medium",
+    "index": 58,
+    "category": "algorithmic",
+    "title": "Game Of Life"
+  },
+  "59": {
+    "difficulty": "easy",
+    "index": 59,
+    "category": "algorithmic",
+    "title": "Caesar Cipher Cracker"
+  },
+  "60": {
+    "difficulty": "medium",
+    "index": 60,
+    "category": "algorithmic",
+    "title": "Dijkstra's Algorithm"
+  },
+  "61": {
+    "difficulty": "easy",
+    "index": 61,
+    "category": "algorithmic",
+    "title": "ROT 13"
+  },
+  "62": {
+    "difficulty": "medium",
+    "index": 62,
+    "category": "algorithmic",
+    "title": "Program that displays MBR Contents"
+  },
+  "63": {
+    "difficulty": "medium",
+    "index": 63,
+    "category": "algorithmic",
+    "title": "Random Name Picker"
+  },
+  "64": {
+    "difficulty": "easy",
+    "index": 64,
+    "category": "algorithmic",
+    "title": "Encrypt/Decrypt Text : Implement at least one from http://rumkin.com/tools/cipher/collection"
+  },
+  "65": {
+    "difficulty": "easy",
+    "index": 65,
+    "category": "algorithmic",
+    "title": "Youtube To MP3"
+  },
+  "66": {
+    "difficulty": "easy",
+    "index": 66,
+    "category": "algorithmic",
+    "title": "Text to Hexadecimal/Binary"
+  },
+  "67": {
+    "difficulty": "medium",
+    "index": 67,
+    "category": "algorithmic",
+    "title": "Calculate the first 1,000 digits of pi iteratively"
+  },
+  "68": {
+    "difficulty": "easy",
+    "index": 68,
+    "category": "algorithmic",
+    "title": "Sierpinski Triangle"
+  },
+  "69": {
+    "difficulty": "medium",
+    "index": 69,
+    "category": "algorithmic",
+    "title": "Mandlebrot Set"
+  },
+  "70": {
+    "difficulty": "difficult",
+    "index": 70,
+    "category": "artificial intelligence",
+    "title": "OpenAI Gym Project"
+  },
+  "71": {
+    "difficulty": "medium",
+    "index": 71,
+    "category": "artificial intelligence",
+    "title": "Al for Roguelikes"
+  },
+  "72": {
+    "difficulty": "medium",
+    "index": 72,
+    "category": "artificial intelligence",
+    "title": "Sudoku/n-Puzzle Solver using A* algorithm"
+  },
+  "73": {
+    "difficulty": "medium",
+    "index": 73,
+    "category": "artificial intelligence",
+    "title": "Connect-4 AI Player using Alpha-Beta Pruning"
+  },
+  "74": {
+    "difficulty": "easy",
+    "index": 74,
+    "category": "artificial intelligence",
+    "title": "Basic Neural Network - Simulate individual neurons and their connections"
+  },
+  "75": {
+    "difficulty": "medium",
+    "index": 75,
+    "category": "artificial intelligence",
+    "title": "Real Neural Network - Implement a basic feed-fonNard neural network using matrices for entire layers along iwth matric operations for computation"
+  },
+  "76": {
+    "difficulty": "medium",
+    "index": 76,
+    "category": "artificial intelligence",
+    "title": "Convolutional Neural Network: Implement a convolutional N.N. for a handwritten digit recognition, test on MNIST dataset (Use TensorFlow, Theano, etc...)"
+  },
+  "77": {
+    "difficulty": "difficult",
+    "index": 77,
+    "category": "artificial intelligence",
+    "title": "Convolutional Neural Network: Implement your own convolutional neural network for handwritten digital recognition test on MNIST dataset (Without TensorFlow, Theano, etc.)"
+  },
+  "78": {
+    "difficulty": "medium",
+    "index": 78,
+    "category": "compiler/interpreter/debugger",
+    "title": "Virtual Machine with a Script that Writes \"Hello, World\""
+  },
+  "79": {
+    "difficulty": "f_you",
+    "index": 79,
+    "category": "compiler/interpreter/debugger",
+    "title": "Basic Bootloader",
+    "comments": "(with extended file system)"
+  },
+  "80": {
+    "difficulty": "medium",
+    "index": 80,
+    "category": "compiler/interpreter/debugger",
+    "title": "Terminal Shell (Executable Binaries, Pipe System, Redirection, and History)",
+    "comments": "(BONUS: Make it a GUI)"
+  },
+  "81": {
+    "difficulty": "medium",
+    "index": 81,
+    "category": "compiler/interpreter/debugger",
+    "title": "HTML + JavaScript Debugger"
+  },
+  "82": {
+    "difficulty": "medium",
+    "index": 82,
+    "category": "compiler/interpreter/debugger",
+    "title": "Write an Interpreted LISP-like Programming Language"
+  },
+  "83": {
+    "difficulty": "difficult",
+    "index": 83,
+    "category": "compiler/interpreter/debugger",
+    "title": "Make an application that is capable of mounting filesystems from other OSes using the FUSE model"
+  },
+  "84": {
+    "difficulty": "medium",
+    "index": 84,
+    "category": "compiler/interpreter/debugger",
+    "title": "Universal Asynchronous Receiver/Transmitter (UART) Game (In assmebly)"
+  },
+  "85": {
+    "difficulty": "difficult",
+    "index": 85,
+    "category": "compiler/interpreter/debugger",
+    "title": "Pong Game as a UEFI file in color (Hint: http://www.rodsbooks.com/efi-programming/index.html)"
+  },
+  "86": {
+    "difficulty": "difficult",
+    "index": 86,
+    "category": "compiler/interpreter/debugger",
+    "title": "Design an Esoteric Language"
+  },
+  "87": {
+    "difficulty": "difficult",
+    "index": 87,
+    "category": "compiler/interpreter/debugger",
+    "title": "C Compiler"
+  },
+  "88": {
+    "difficulty": "difficult",
+    "index": 88,
+    "category": "compiler/interpreter/debugger",
+    "title": "Turing Machine Simulator"
+  },
+  "89": {
+    "difficulty": "difficult",
+    "index": 89,
+    "category": "compiler/interpreter/debugger",
+    "title": "Read, Evaluate, Print Loop using a compiled language"
+  },
+  "90": {
+    "difficulty": "medium",
+    "index": 90,
+    "category": "compiler/interpreter/debugger",
+    "title": "Static Website Generator (Scriptable Templates + Content -> HTML and CSS)"
+  },
+  "91": {
+    "difficulty": "medium",
+    "index": 91,
+    "category": "emulation/modeling",
+    "title": "Chip - 8 Emulator",
+    "comments": "(Hard Mode: Cached Interpreter. Fuck You: Dynamic Recompiler, use dynarec/jit library)"
+  },
+  "92": {
+    "difficulty": "medium",
+    "index": 92,
+    "category": "emulation/modeling",
+    "title": "Double Pendulum Simulation"
+  },
+  "93": {
+    "difficulty": "medium",
+    "index": 93,
+    "category": "emulation/modeling",
+    "title": "Constructive Solid Geometry"
+  },
+  "94": {
+    "difficulty": "difficult",
+    "index": 94,
+    "category": "emulation/modeling",
+    "title": "Ray Tracer"
+  },
+  "95": {
+    "difficulty": "difficult",
+    "index": 95,
+    "category": "emulation/modeling",
+    "title": "Real-Time Fast Fourier Transform Spectrum Visualizer"
+  },
+  "96": {
+    "difficulty": "easy",
+    "index": 96,
+    "category": "emulation/modeling",
+    "title": "Generate a Complimentary Color from any input color"
+  },
+  "97": {
+    "difficulty": "medium",
+    "index": 97,
+    "category": "emulation/modeling",
+    "title": "Generate a 5-Color Scheme from the most dominant tones in any image"
+  },
+  "98": {
+    "difficulty": "f_you",
+    "index": 98,
+    "category": "emulation/modeling",
+    "title": "General Lambert's-Problem Solver (At least it's not rocket science... Oh wait, it actually is)"
+  },
+  "99": {
+    "difficulty": "difficult",
+    "index": 99,
+    "category": "emulation/modeling",
+    "title": "TI-86 Emulator",
+    "comments": "(Bonus: Include the Option to Create Programs)"
+  },
+  "100": {
+    "difficulty": "medium",
+    "index": 100,
+    "category": "emulation/modeling",
+    "title": "N-Body Simulator, with particles having a certain mass and radius depending on the mass that merge if they collide",
+    "comments": "(Bonus: Include a GUI where you can place particles)"
+  },
+  "101": {
+    "difficulty": "easy",
+    "index": 101,
+    "category": "emulation/modeling",
+    "title": "Eulerian Path"
+  },
+  "102": {
+    "difficulty": "easy",
+    "index": 102,
+    "category": "emulation/modeling",
+    "title": "Draw a spinning 3D Cube"
+  },
+  "103": {
+    "difficulty": "easy",
+    "index": 103,
+    "category": "emulation/modeling",
+    "title": "Cellular Textures"
+  },
+  "104": {
+    "difficulty": "medium",
+    "index": 104,
+    "category": "games",
+    "title": "Knight's Tour"
+  },
+  "105": {
+    "difficulty": "difficult",
+    "index": 105,
+    "category": "games",
+    "title": "Monster Raising/Breeding Simulator"
+  },
+  "106": {
+    "difficulty": "medium",
+    "index": 106,
+    "category": "games",
+    "title": "Tetris"
+  },
+  "107": {
+    "difficulty": "easy",
+    "index": 107,
+    "category": "games",
+    "title": "Snake"
+  },
+  "108": {
+    "difficulty": "medium",
+    "index": 108,
+    "category": "games",
+    "title": "Pipe Dreams"
+  },
+  "109": {
+    "difficulty": "medium",
+    "index": 109,
+    "category": "games",
+    "title": "Pac Man, With Different Behaviors for each ghost"
+  },
+  "110": {
+    "difficulty": "difficult",
+    "index": 110,
+    "category": "games",
+    "title": "Dragon Quest / Basic RPG Engine"
+  },
+  "111": {
+    "difficulty": "easy",
+    "index": 111,
+    "category": "games",
+    "title": "Rock Paper Scissors"
+  },
+  "112": {
+    "difficulty": "difficult",
+    "index": 112,
+    "category": "games",
+    "title": "First-Person Engine in OpenGL (Walking, Looking Around, Jumping on Obstacles)",
+    "comments": "(BONUS: VR Compatibility)"
+  },
+  "113": {
+    "difficulty": "medium",
+    "index": 113,
+    "category": "games",
+    "title": "Shuffle a Deck of Cards",
+    "comments": "(Include a visualization)"
+  },
+  "114": {
+    "difficulty": "medium",
+    "index": 114,
+    "category": "games",
+    "title": "Simulate a game of Tag using a multi-agent system",
+    "comments": "(Include a visualization)"
+  },
+  "115": {
+    "difficulty": "difficult",
+    "index": 115,
+    "category": "games",
+    "title": "Wolfenstein Clone (FPS, two-dimensional map that appears to be 3-D) (If you need a starting point, search for Bisquit's video about doom-like engines.)"
+  },
+  "116": {
+    "difficulty": "medium",
+    "index": 116,
+    "category": "games",
+    "title": "Scorched Earth Clone"
+  },
+  "117": {
+    "difficulty": "medium",
+    "index": 117,
+    "category": "games",
+    "title": "Minesweeper"
+  },
+  "118": {
+    "difficulty": "medium",
+    "index": 118,
+    "category": "games",
+    "title": "An AudioNisual 64KB Demonstration"
+  },
+  "119": {
+    "difficulty": "medium",
+    "index": 119,
+    "category": "games",
+    "title": "Sudoku"
+  },
+  "120": {
+    "difficulty": "difficult",
+    "index": 120,
+    "category": "games",
+    "title": "Danmaku (Bullet Hell) Engine"
+  },
+  "121": {
+    "difficulty": "difficult",
+    "index": 121,
+    "category": "games",
+    "title": "Roguelike Engine/Dungeon Generator"
+  },
+  "122": {
+    "difficulty": "easy",
+    "index": 122,
+    "category": "games",
+    "title": "Design a Game Engine in Unity"
+  },
+  "123": {
+    "difficulty": "easy",
+    "index": 123,
+    "category": "games",
+    "title": "Yahtzee"
+  },
+  "124": {
+    "difficulty": "easy",
+    "index": 124,
+    "category": "games",
+    "title": "Oil Panic"
+  },
+  "125": {
+    "difficulty": "medium",
+    "index": 125,
+    "category": "games",
+    "title": "Chess"
+  },
+  "126": {
+    "difficulty": "difficult",
+    "index": 126,
+    "category": "games",
+    "title": "Go (No AI Necessary)"
+  },
+  "127": {
+    "difficulty": "easy",
+    "index": 127,
+    "category": "games",
+    "title": "Connect Four"
+  },
+  "128": {
+    "difficulty": "medium",
+    "index": 128,
+    "category": "games",
+    "title": "Mastermind"
+  },
+  "129": {
+    "difficulty": "medium",
+    "index": 129,
+    "category": "games",
+    "title": "Missile Command Game"
+  },
+  "130": {
+    "difficulty": "medium",
+    "index": 130,
+    "category": "games",
+    "title": "Tron"
+  },
+  "131": {
+    "difficulty": "medium",
+    "index": 131,
+    "category": "games",
+    "title": "Breakout"
+  },
+  "132": {
+    "difficulty": "easy",
+    "index": 132,
+    "category": "games",
+    "title": "Simon"
+  },
+  "133": {
+    "difficulty": "difficult",
+    "index": 133,
+    "category": "compiler/interpreter/debugger",
+    "title": "LISP Interpreter"
+  },
+  "134": {
+    "difficulty": "easy",
+    "index": 134,
+    "category": "algorithmic",
+    "title": "Ulam Spiral"
+  },
+  "135": {
+    "difficulty": "medium",
+    "index": 135,
+    "category": "practical",
+    "title": "Bellman-Ford Simulation with at least Five Vertices"
+  },
+  "136": {
+    "difficulty": "medium",
+    "index": 136,
+    "category": "practical",
+    "title": "Matrix Arithmetic"
+  },
+  "137": {
+    "difficulty": "medium",
+    "index": 137,
+    "category": "practical",
+    "title": "File Compression Utility (Make it GUI)"
+  },
+  "138": {
+    "difficulty": "easy",
+    "index": 138,
+    "category": "practical",
+    "title": "PDF Tagger"
+  },
+  "139": {
+    "difficulty": "difficult",
+    "index": 139,
+    "category": "practical",
+    "title": "Nonogram Generator and Solver"
+  },
+  "140": {
+    "difficulty": "medium",
+    "index": 140,
+    "category": "practical",
+    "title": "Calculate Dot and Cross Product of Two Vectors"
+  },
+  "141": {
+    "difficulty": "medium",
+    "index": 141,
+    "category": "practical",
+    "title": "Bismuth Fractal"
+  },
+  "142": {
+    "difficulty": "medium",
+    "index": 142,
+    "category": "practical",
+    "title": "Seam Carving"
+  },
+  "143": {
+    "difficulty": "medium",
+    "index": 143,
+    "category": "practical",
+    "title": "Bayesian Filter"
+  },
+  "144": {
+    "difficulty": "difficult",
+    "index": 144,
+    "category": "practical",
+    "title": "WMS viewer that isn’t web based"
+  },
+  "145": {
+    "difficulty": "easy",
+    "index": 145,
+    "category": "emulation/modeling",
+    "title": "ASCII Digital Clock"
+  }
+}
